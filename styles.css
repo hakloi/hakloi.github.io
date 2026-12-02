@@ -1,0 +1,31 @@
+/**  CSS custom properties **/
+:root {
+--color-background: rgb(13, 14, 30);
+--color-surface: rgb(42, 46, 94);
+--color-text: white;
+--font-primary: 'Helvetica'; 
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+}
+
+
+
+.header-title {
+    font-weight: 100;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2px 4px;
+}
+
+.portfiolio-section {
+    color: rgb(18, 78, 32);
+    border-radius: 10px;
+    font-weight: 100;
+    font-family: 'Courier New', Courier, monospace;
+
+    background-color: rgb(104, 210, 129, 0.8);
+    padding: 2px 4px;
+}
