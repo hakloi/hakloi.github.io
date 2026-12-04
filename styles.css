@@ -17,6 +17,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* Base design */
 body {
     background-color: var(--color-background);
@@ -125,21 +129,6 @@ body {
     cursor: pointer;
 }
 
-/* Mobile header */
-@media (max-width: 750px) {
-    .header-container {
-        flex-direction: column;
-        justify-content: center;
-        padding-block: 20px;
-    }
-
-    .menu ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px 20px;
-    }
-}
-
 
 /*  MAIN  */
 
@@ -178,7 +167,3 @@ img {
     padding: 2px 4px;
 }
 
-
-.site-header {
-    background-color: red !important;
-}
