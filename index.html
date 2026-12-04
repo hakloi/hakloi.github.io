@@ -76,29 +76,41 @@
             <h2>Selected Projects</h2>
             <p>A selection of academic and pet projects.</p>
 
-            <!-- Project card-->
-            <article class="project-card">
-                <figure class="project-card__image">
-                    <img src="assets/images/financial-advisor-bot.jpg" alt="Financial Advisor Bot">
-                </figure>
-                <div class="project-card__content">
-                    <h3 class="project-card__title">Financial Advisor Bot</h3>
-                    <p class="project-card__status">Completed</p>
-                    <p class="project-card__technologies">
-                        Python, FastAPI, React, Vite, PostgreSQL, Celery, Redis, OpenAI-compatible API, Groq, MOEX data
-                        parser
-                    </p>
-                    <p class="project-card__description">
-                        Fina is a personal financial assistant. The application helps users track income and expenses,
-                        analyze their financial situation, and receive recommendations through an AI chat.
-                        The interface is available in English and Russian.</p>
-                    <div class="project-card__footer">
-                        <a href="https://github.com/hakloi/financial-advisor-bot">GitHub</a>
-                        <!--TO DO : find relevant copy of diploma without 1st page-->
-                        <a href="files/London%20Final%20Project.pdf">Final Project Report</a>
+            <!-- Projects grid -->
+            <div class="projects-grid">
+
+                <!-- Project card 1 -->
+                <article class="project-card">
+                    <figure class="project-card__image">
+                        <img src="assets/images/financial-advisor-bot.jpg" alt="Financial Advisor Bot">
+                    </figure>
+
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Financial Advisor Bot</h3>
+                        <p class="project-card__status">Completed</p>
+
+                        <p class="project-card__technologies">
+                            Python, FastAPI, React, Vite, PostgreSQL, Celery, Redis, OpenAI-compatible API, Groq, MOEX
+                            data parser
+                        </p>
+
+                        <p class="project-card__description">
+                            Fina is a personal financial assistant. The application helps users track income and
+                            expenses,
+                            analyze their financial situation, and receive recommendations through an AI chat.
+                            The interface is available in English and Russian.
+                        </p>
+
+                        <div class="project-card__footer">
+                            <a href="https://github.com/hakloi/financial-advisor-bot">GitHub</a>
+                            <a href="files/London%20Final%20Project.pdf">Final Project Report</a>
+                        </div>
                     </div>
-                </div>
-            </article>
+                </article>
+
+                <!-- Project card 2 will go here -->
+
+            </div>
 
 
 
@@ -123,6 +135,12 @@
     </main>
 
     <footer>© 2026 Violetta Sharma</footer>
+
+
+    <div class="scroll-spider" aria-hidden="true">
+    <div class="scroll-spider__thread"></div>
+    <div class="scroll-spider__body">🕷️</div>
+</div>
 </body>
 
 </html>
