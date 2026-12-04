@@ -177,3 +177,8 @@ img {
     background-color: rgb(104, 210, 129, 0.8);
     padding: 2px 4px;
 }
+
+
+.site-header {
+    background-color: red !important;
+}
