@@ -315,6 +315,7 @@ img {
     border-left: 3px solid rgb(40, 125, 70);
 
     font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
     font-size: 16px;
     font-weight: 600;
     letter-spacing: 1.2px;
@@ -417,6 +418,7 @@ img {
         font-size: 17px;
         white-space: normal;
         line-height: 1.2;
+        font-weight: bold;
     }
 
     .header-alias {
@@ -518,5 +520,39 @@ img {
         grid-template-columns: 1fr;
     }
 
+
+
+    /* MOBILE TYPOGRAPHY */
+
+    section h1 {
+        font-size: 25px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    section h3 {
+        font-size: 17px;
+    }
+
+    section p {
+        font-size: 14px;
+    }
+
+    /* Project cards */
+    .project-card__title {
+        font-size: 18px;
+    }
+
+    .project-card__description {
+        font-size: 13px;
+    }
+
+    /* Section labels */
+    .portfiolio-section {
+        font-size: 12px;
+        letter-spacing: 0.8px;
+    }
 
 }
