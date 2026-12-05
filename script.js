@@ -8,7 +8,7 @@ function updateSpiderPosition() {
         scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0;
 
     const maxDrop = window.innerHeight * 0.6;
-    const minDrop = 70;
+    const minDrop = 100;
 
     const spiderPosition = minDrop + scrollProgress * maxDrop;
 
