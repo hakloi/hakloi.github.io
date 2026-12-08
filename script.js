@@ -72,6 +72,83 @@ const translation = {
             ]
         },
 
+        "achievements": {
+            "title": "Достижения и обучение",
+            "description": "Соревнования, инженерное образование и профессиональное развитие.",
+
+            "years": [
+                {
+                    "year": "2026",
+                    "items": [
+                        {
+                            "title": "Yandex Algorithms Rating",
+                            "result": "TOP 100",
+                            "category": "Algorithms",
+                            "description": "Вхождение в топ-100 рейтинга алгоритмических задач."
+                        },
+                        {
+                            "title": "Школа цифровой схемотехники",
+                            "result": "2026–2027",
+                            "category": "Engineering · YADRO",
+                            "description": "Изучение цифровой логики, схемотехники и FPGA."
+                        },
+                        {
+                            "title": "AI Safety Courses",
+                            "result": "Completed",
+                            "category": "Monoid",
+                            "description": "Дополнительное обучение в области безопасности искусственного интеллекта."
+                        },
+                        {
+                            "title": "LeetCode",
+                            "result": "300+",
+                            "category": "Algorithms",
+                            "description": "Решено более 300 алгоритмических задач."
+                        }
+                    ]
+                },
+                {
+                    "year": "2025",
+                    "items": [
+                        {
+                            "title": "Autumn Hack GlowByte",
+                            "result": "2nd place",
+                            "category": "Machine Learning · Hackathon",
+                            "description": "Разработка модели предсказания самовозгорания угля."
+                        },
+                        {
+                            "title": "DataDojo ML-Blitz",
+                            "result": "41st place",
+                            "category": "Machine Learning · Competition",
+                            "description": "41-е место в соревновании по машинному обучению (Top 100)."
+                        },
+                        {
+                            "title": "Leaders of Digital Technologies",
+                            "result": "Hackathon",
+                            "category": "NLP · ruBERT",
+                            "description": "Классификация банковских отзывов и трёхклассовый анализ тональности с использованием ruBERT и One-vs-Rest Logistic Regression."
+                        },
+                        {
+                            "title": "Yandex ML Training",
+                            "result": "Certificate",
+                            "category": "Machine Learning",
+                            "description": "Образовательная программа по машинному обучению."
+                        }
+                    ]
+                },
+                {
+                    "year": "2024",
+                    "items": [
+                        {
+                            "title": "DevOps",
+                            "result": "Course",
+                            "category": "GeekBrains",
+                            "description": "Дополнительное обучение DevOps и инструментам инфраструктуры."
+                        }
+                    ]
+                }
+            ]
+        },
+
         "contact": {
             "title": "Let's contact!",
             "description": "Interested in software engineering, machine learning, or robotics? Feel free to reach out. I'm always open to discussing engineering ideas and interesting projects."
@@ -121,7 +198,85 @@ const translation = {
                     ]
                 }
             ]
-        }
+        },
+
+        "achievements": {
+            "title": "Achievements & Education",
+            "description": "Competitions, engineering education, and professional development.",
+
+            "years": [
+                {
+                    "year": "2026",
+                    "items": [
+                        {
+                            "title": "Yandex Algorithms Rating",
+                            "result": "TOP 100",
+                            "category": "Algorithms",
+                            "description": "Ranked among the top 100 participants in algorithmic challenges."
+                        },
+                        {
+                            "title": "School of Digital Circuit Design",
+                            "result": "2026–2027",
+                            "category": "Engineering · YADRO",
+                            "description": "Studying digital logic, circuit design, and FPGA development."
+                        },
+                        {
+                            "title": "AI Safety Courses",
+                            "result": "Completed",
+                            "category": "Monoid",
+                            "description": "Additional education in AI safety."
+                        },
+                        {
+                            "title": "LeetCode",
+                            "result": "300+",
+                            "category": "Algorithms",
+                            "description": "Solved more than 300 algorithmic problems."
+                        }
+                    ]
+                },
+                {
+                    "year": "2025",
+                    "items": [
+                        {
+                            "title": "Autumn Hack GlowByte",
+                            "result": "2nd place",
+                            "category": "Machine Learning · Hackathon",
+                            "description": "Developed a model to predict spontaneous coal ignition."
+                        },
+                        {
+                            "title": "DataDojo ML-Blitz",
+                            "result": "41st place",
+                            "category": "Machine Learning · Competition",
+                            "description": "41st place in a machine learning competition (Top 100)."
+                        },
+                        {
+                            "title": "Leaders of Digital Technologies",
+                            "result": "Hackathon",
+                            "category": "NLP · ruBERT",
+                            "description": "Bank review classification and three-class sentiment analysis using ruBERT and One-vs-Rest Logistic Regression."
+                        },
+                        {
+                            "title": "Yandex ML Training",
+                            "result": "Certificate",
+                            "category": "Machine Learning",
+                            "description": "Machine Learning educational program."
+                        }
+                    ]
+                },
+                {
+                    "year": "2024",
+                    "items": [
+                        {
+                            "title": "DevOps",
+                            "result": "Course",
+                            "category": "GeekBrains",
+                            "description": "Additional training in DevOps and infrastructure tools."
+                        }
+                    ]
+                }
+            ]
+        },
+
     },
 
     "es": {
@@ -167,7 +322,85 @@ const translation = {
                     ]
                 }
             ]
-        }
+        },
+
+        "achievements": {
+            "title": "Logros y formación",
+            "description": "Competiciones, formación en ingeniería y desarrollo profesional.",
+
+            "years": [
+                {
+                    "year": "2026",
+                    "items": [
+                        {
+                            "title": "Yandex Algorithms Rating",
+                            "result": "TOP 100",
+                            "category": "Algoritmos",
+                            "description": "Entre los 100 mejores participantes en desafíos algorítmicos."
+                        },
+                        {
+                            "title": "Escuela de Diseño de Circuitos Digitales",
+                            "result": "2026–2027",
+                            "category": "Ingeniería · YADRO",
+                            "description": "Estudio de lógica digital, diseño de circuitos y desarrollo FPGA."
+                        },
+                        {
+                            "title": "AI Safety Courses",
+                            "result": "Completed",
+                            "category": "Monoid",
+                            "description": "Formación adicional en seguridad de inteligencia artificial."
+                        },
+                        {
+                            "title": "LeetCode",
+                            "result": "300+",
+                            "category": "Algoritmos",
+                            "description": "Más de 300 problemas algorítmicos resueltos."
+                        }
+                    ]
+                },
+                {
+                    "year": "2025",
+                    "items": [
+                        {
+                            "title": "Autumn Hack GlowByte",
+                            "result": "2nd place",
+                            "category": "Machine Learning · Hackathon",
+                            "description": "Desarrollo de un modelo para predecir la autocombustión del carbón."
+                        },
+                        {
+                            "title": "DataDojo ML-Blitz",
+                            "result": "41st place",
+                            "category": "Machine Learning · Competition",
+                            "description": "41.º puesto en una competición de aprendizaje automático (Top 100)."
+                        },
+                        {
+                            "title": "Leaders of Digital Technologies",
+                            "result": "Hackathon",
+                            "category": "NLP · ruBERT",
+                            "description": "Clasificación de reseñas bancarias y análisis de sentimientos en tres clases mediante ruBERT y One-vs-Rest Logistic Regression."
+                        },
+                        {
+                            "title": "Yandex ML Training",
+                            "result": "Certificate",
+                            "category": "Machine Learning",
+                            "description": "Programa educativo de Machine Learning."
+                        }
+                    ]
+                },
+                {
+                    "year": "2024",
+                    "items": [
+                        {
+                            "title": "DevOps",
+                            "result": "Course",
+                            "category": "GeekBrains",
+                            "description": "Formación adicional en DevOps y herramientas de infraestructura."
+                        }
+                    ]
+                }
+            ]
+        },
+
     },
 
 }
@@ -289,17 +522,59 @@ function renderTechnologies() {
             <h3>${category.name}</h3>
             <div class="technology-tags">
                 ${category.technologies.map(tech =>
-                    `<span>${tech}</span>`
-                ).join("")}
+        `<span>${tech}</span>`
+    ).join("")}
             </div>
         </article>
     `).join("");
 }
 
 function renderAchievements(lang) {
+    const achievements = translation[lang].achievements;
 
+    document.getElementById("achievements-title").textContent =
+        achievements.title;
+
+    document.getElementById("achievements-description").textContent =
+        achievements.description;
+
+    const achievementsList =
+        document.getElementById("achievements-list");
+
+    achievementsList.innerHTML = achievements.years.map(group => `
+        <div class="achievement-year">
+
+            <div class="achievement-year__label">
+                ${group.year}
+            </div>
+
+            <div class="achievement-year__items">
+
+                ${group.items.map(item => `
+                    <article class="achievement-card">
+
+                        <div class="achievement-card__header">
+                            <span class="achievement-result">
+                                ${item.result}
+                            </span>
+                        </div>
+
+                        <h3>${item.title}</h3>
+
+                        <span class="achievement-category">
+                            ${item.category}
+                        </span>
+
+                        <p>${item.description}</p>
+
+                    </article>
+                `).join("")}
+
+            </div>
+
+        </div>
+    `).join("");
 }
-
 
 function renderContact(lang) {
 

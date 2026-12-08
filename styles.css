@@ -210,6 +210,124 @@ section p {
 }
 
 
+/* ACHIEVEMENTS */
+
+#achievements-description {
+    max-width: 750px;
+    margin-bottom: 30px;
+}
+
+#achievements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.achievement-year {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 18px;
+}
+
+/* YEAR */
+
+.achievement-year__label {
+    position: relative;
+
+    padding-top: 12px;
+    padding-left: 18px;
+
+    color: var(--color-accent);
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    font-weight: 600;
+
+    border-left: 2px solid rgba(130, 110, 220, 0.4);
+}
+
+.achievement-year__label::before {
+    content: "";
+
+    position: absolute;
+    top: 16px;
+    left: -6px;
+
+    width: 10px;
+    height: 10px;
+
+    background: var(--color-accent);
+    border-radius: 50%;
+}
+
+/* ACHIEVEMENT CARDS */
+
+.achievement-year__items {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.achievement-card {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    padding: 14px 16px;
+
+    background: rgb(25, 26, 52);
+    border: 1px solid rgba(130, 110, 220, 0.20);
+    border-radius: 9px;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.achievement-card:hover {
+    border-color: var(--color-accent);
+    background: rgb(29, 30, 61);
+}
+
+.achievement-card__header {
+    display: flex;
+    align-items: center;
+}
+
+.achievement-result {
+    width: fit-content;
+    padding: 3px 7px;
+
+    color: #c9c0ff;
+    background: rgba(130, 110, 220, 0.12);
+
+    border: 1px solid rgba(130, 110, 220, 0.2);
+    border-radius: 4px;
+
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+}
+
+.achievement-card h3 {
+    margin: 0;
+
+    color: #f0efff;
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.achievement-category {
+    color: #a99af5;
+    font-size: 0.73rem;
+}
+
+.achievement-card p {
+    margin: 0;
+
+    color: #b9bad0;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
 
 /* MOBILE */
 
@@ -223,12 +341,26 @@ section p {
         font-size: 1.1rem;
     }
 
-        #technologies-list {
+    #technologies-list {
         grid-template-columns: 1fr;
     }
 
     .technology-category:last-child {
         grid-column: auto;
+    }
+
+    .achievement-year {
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .achievement-year__items {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-year__label {
+        font-size: 0.95rem;
+        padding-left: 12px;
     }
 }
 
