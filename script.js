@@ -169,8 +169,64 @@ const translation = {
             ]
         }
     },
+
 }
 
+const technologyData = {
+    "title": "Tools & Technologies",
+    "categories": [
+        {
+            "name": "Machine Learning & Data Science",
+            "technologies": [
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "LightGBM",
+                "PyTorch",
+                "Transformers",
+                "BERT / ruBERT",
+                "Matplotlib",
+                "Seaborn"
+            ]
+        },
+        {
+            "name": "Backend & Data Engineering",
+            "technologies": [
+                "FastAPI",
+                "REST API",
+                "SQL",
+                "PostgreSQL",
+                "Redis",
+                "Celery",
+                "PyTest",
+                "Docker"
+            ]
+        },
+        {
+            "name": "Hardware & Digital Systems",
+            "technologies": [
+                "Verilog",
+                "FPGA",
+                "Intel Quartus",
+                "Digital Logic",
+                "Circuit Design"
+            ]
+        },
+        {
+            "name": "Programming Languages & Tools",
+            "technologies": [
+                "Python",
+                "Kotlin",
+                "JavaScript",
+                "C++",
+                "Git",
+                "GitHub",
+                "Linux",
+                "Grafana"
+            ]
+        },
+    ]
+};
 
 // TRANSLATIONS -- CODE
 function renderIntroduction(lang) {
@@ -220,8 +276,24 @@ function renderProjects(lang) {
 
 }
 
-function renderTechnologies(lang) {
+function renderTechnologies() {
+    const technologies = technologyData;
 
+    document.getElementById("technologies-title").textContent =
+        technologies.title;
+
+    const technologiesList = document.getElementById("technologies-list");
+
+    technologiesList.innerHTML = technologies.categories.map(category => `
+        <article class="technology-category">
+            <h3>${category.name}</h3>
+            <div class="technology-tags">
+                ${category.technologies.map(tech =>
+                    `<span>${tech}</span>`
+                ).join("")}
+            </div>
+        </article>
+    `).join("");
 }
 
 function renderAchievements(lang) {
@@ -258,6 +330,8 @@ function changeLanguage(lang) {
             render(lang);
         }
     }
+
+    renderTechnologies();
 }
 
 // LANGUAGE SELECT
